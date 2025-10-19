@@ -1,5 +1,12 @@
 # Installing Naous Python Server
 
+## Table of Contents
+
+- [Quick Setup](<#Quick Setup>)
+- [Install Python](<#Install Python>)
+- [Setup Virtual Environment](<#Install Steps>)
+- [Running the server](<#Running the server>)
+
 ## Summary
 
 This install guide assumes you have already cloned the repo and have a local copy of the files. If you have not already done so, please go do that first and then return here to proceed with server setup.
