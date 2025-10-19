@@ -4,7 +4,7 @@
 
 - [Quick Setup](<#quick-setup>)
 - [Install Python](<#install-python>)
-- [Setup Virtual Environment](<#install-steps>)
+- [Setup Virtual Environment](<#install-virtual-environment>)
 - [Running the server](<#running-the-server>)
 
 ## Summary
@@ -45,7 +45,7 @@ You can use `brew` to install Python with a command like the following:
 
 ```brew install python@3.13.9```
 
-## Install Steps
+## Install Virtual Environment
 
 Note that your exact steps will vary slightly based on your OS platform of choice (Windows or Linux).
 
