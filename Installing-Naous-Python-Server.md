@@ -2,10 +2,10 @@
 
 ## Table of Contents
 
-- [Quick Setup](<#Quick Setup>)
-- [Install Python](<#Install Python>)
-- [Setup Virtual Environment](<#Install Steps>)
-- [Running the server](<#Running the server>)
+- [Quick Setup](<#quick-setup>)
+- [Install Python](<#install-python>)
+- [Setup Virtual Environment](<#install-steps>)
+- [Running the server](<#running-the-server>)
 
 ## Summary
 
